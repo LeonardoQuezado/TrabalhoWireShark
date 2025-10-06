@@ -22,7 +22,7 @@ def converter_moeda(valor, moeda):
 
 def main():
     # Configuração do servidor
-    HOST = '127.0.0.1'
+    HOST = '192.168.0.14'
     PORT = 5001
     
     # Criar socket TCP
