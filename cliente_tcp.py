@@ -2,7 +2,7 @@ import socket
 
 def main():
     # Configuração do cliente
-    HOST = '192.168.0.14'
+    HOST = '127.0.0.1'
     PORT = 5001
     
     # Criar socket TCP
